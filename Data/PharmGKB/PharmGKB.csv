@@ -1,0 +1,1271 @@
+DrugBank ID,Gene,CUI,Drug_Name,ADR_Name
+DB01454,CYP2C19,C4014808,Midomafetamine,Hypertension
+DB01048,LST1,C3541994,Abacavir,Drug Hypersensitivity Syndrome
+DB01048,LTA,C3541994,Abacavir,Drug Hypersensitivity Syndrome
+DB01048,LTB,C3541994,Abacavir,Drug Hypersensitivity Syndrome
+DB01048,HLA-B,C3541994,Abacavir,Drug Hypersensitivity Syndrome
+DB01418,APOE,C0019080,Acenocoumarol,Hemorrhage
+DB01418,CYP2C9,C0019080,Acenocoumarol,Hemorrhage
+DB01418,VKORC1,C0019080,Acenocoumarol,Hemorrhage
+DB00316,UGT1A9,C0085605,Acetaminophen,Liver Failure
+DB00316,HLA-DQB1,C1869024,Acetaminophen,Severe cutaneous adverse reactions (SMQ)
+DB00316,PLA2G4A,C0042109,Acetaminophen,Urticaria
+DB00316,TNFRSF11A,C0002994,Acetaminophen,Angioedema
+DB00316,TNFRSF11A,C0042109,Acetaminophen,Urticaria
+DB00316,PLCG1,C0002994,Acetaminophen,Angioedema
+DB00819,HLA-B,C0038325,Acetazolamide,Stevens-Johnson Syndrome
+DB00802,OPRM1,C0235063,Alfentanil,Respiratory Depression
+DB00437,HLA-B,C3541994,Allopurinol,Drug Hypersensitivity Syndrome
+DB00437,HLA-A,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB00437,HLA-B,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB00437,PSORS1C1,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB00437,NOTCH4,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB00437,PSORS1C1,C0038325,Allopurinol,Stevens-Johnson Syndrome
+DB00437,PSORS1C1,C4087541,Allopurinol,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00437,HLA-DRB1,C3541994,Allopurinol,Drug Hypersensitivity Syndrome
+DB00437,HLA-C,C3541994,Allopurinol,Drug Hypersensitivity Syndrome
+DB00437,HLA-C,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB00437,HLA-C,C4227880,Allopurinol,Skin Rash
+DB00437,POU5F1,C0038325,Allopurinol,Stevens-Johnson Syndrome
+DB00437,POU5F1,C0014518,Allopurinol,Toxic Epidermal Necrolysis
+DB00437,PSORS1C1,C0014518,Allopurinol,Toxic Epidermal Necrolysis
+DB00437,HLA-DQB1,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB00437,HLA-DRB1,C1869024,Allopurinol,Severe cutaneous adverse reactions (SMQ)
+DB01118,NOS1AP,C0085612,Amiodarone,Ventricular arrhythmia
+DB01118,NOS1AP,C1969409,Amiodarone,Prolonged QTc
+DB01118,NOS1AP,C0023976,Amiodarone,Long QT Syndrome
+DB01118,KCNH2,C0040479,Amiodarone,Torsades de Pointes
+DB01118,KCNE1,C0040479,Amiodarone,Torsades de Pointes
+DB06288,MC4R,C0020557,Amisulpride,Hypertriglyceridemia
+DB06288,MC4R,C0043094,Amisulpride,Weight Gain
+DB06288,SH2B1,C0023824,Amisulpride,LDL Cholesterol Lipoproteins
+DB00613,G6PD,C0019054,Amodiaquine,Hemolysis (disorder)
+DB01060,HLA-DQB1,C0860207,Amoxicillin,Drug-Induced Liver Disease
+DB01060,HLA-B,C0860207,Amoxicillin,Drug-Induced Liver Disease
+DB00182,KAT2B,C1510472,Amphetamine,Drug Dependence
+DB01217,ESR1,C0026858,Anastrozole,Musculoskeletal Pain
+DB01217,TNFRSF11B,C0005944,Anastrozole,Metabolic Bone Disorder
+DB01217,TNFRSF11B,C0029456,Anastrozole,Osteoporosis
+DB01217,MAP4K4,C0016658,Anastrozole,Fracture
+DB01217,CYP19A1,C0003862,Anastrozole,Arthralgia
+DB01217,ABCB1,C0003862,Anastrozole,Arthralgia
+DB06605,ABCB1,C0019080,Apixaban,Hemorrhage
+DB01238,MC4R,C0043094,Aripiprazole,Weight Gain
+DB01238,FAAH,C0043094,Aripiprazole,Weight Gain
+DB01238,SH2B1,C0023824,Aripiprazole,LDL Cholesterol Lipoproteins
+DB01238,CNR1,C0043094,Aripiprazole,Weight Gain
+DB01238,DRD2,C0392156,Aripiprazole,Akathisia
+DB09274,G6PD,C0002871,Artesunate,Anemia
+DB09274,IKBKG,C0002871,Artesunate,Anemia
+DB09274,G6PD,C0019054,Artesunate,Hemolysis (disorder)
+DB00945,PEAR1,C0027051,Acetylsalicylic acid,Myocardial Infarction
+DB00945,IL4,C0004096,Acetylsalicylic acid,Asthma
+DB00945,IL1B,C0030920,Acetylsalicylic acid,Peptic Ulcer
+DB00945,ADORA1,C0004096,Acetylsalicylic acid,Asthma
+DB00945,FCER1G,C0741250,Acetylsalicylic acid,aspirin sensitivity
+DB00945,TBXA2R,C0004096,Acetylsalicylic acid,Asthma
+DB00945,FSIP1,C0004096,Acetylsalicylic acid,Asthma
+DB00945,PPARG,C0020517,Acetylsalicylic acid,Hypersensitivity
+DB00945,CEP68,C0004096,Acetylsalicylic acid,Asthma
+DB00945,NOS3,C1739098,Acetylsalicylic acid,In-stent arterial restenosis
+DB00945,HNMT,C0042109,Acetylsalicylic acid,Urticaria
+DB00945,HNMT,C0741250,Acetylsalicylic acid,aspirin sensitivity
+DB00945,LTC4S,C0042109,Acetylsalicylic acid,Urticaria
+DB00945,G6PD,C0019054,Acetylsalicylic acid,Hemolysis (disorder)
+DB00945,TGFB1,C0042109,Acetylsalicylic acid,Urticaria
+DB00945,PTGER2,C0004096,Acetylsalicylic acid,Asthma
+DB00945,COL26A1,C0004096,Acetylsalicylic acid,Asthma
+DB00945,PTGIR,C0004096,Acetylsalicylic acid,Asthma
+DB00945,SLC30A9,C0004096,Acetylsalicylic acid,Asthma
+DB00945,EYA1,C0030920,Acetylsalicylic acid,Peptic Ulcer
+DB00945,ACE,C0004059,Acetylsalicylic acid,aspirin intolerance
+DB00945,TLR3,C0035204,Acetylsalicylic acid,Respiratory System Disorder
+DB00945,HLA-DPB1,C0004096,Acetylsalicylic acid,Asthma
+DB00945,ZBTB22,C0004096,Acetylsalicylic acid,Asthma
+DB00945,AGT,C0030922,Acetylsalicylic acid,Peptic Ulcer Hemorrhage
+DB00945,CHIA,C0004096,Acetylsalicylic acid,Asthma
+DB00945,TSC1,C0004096,Acetylsalicylic acid,Asthma
+DB00945,THRA,C0004096,Acetylsalicylic acid,Asthma
+DB00945,PLA2G4A,C0042109,Acetylsalicylic acid,Urticaria
+DB00945,TNFRSF11A,C0002994,Acetylsalicylic acid,Angioedema
+DB00945,TNFRSF11A,C0042109,Acetylsalicylic acid,Urticaria
+DB00945,PLCG1,C0002994,Acetylsalicylic acid,Angioedema
+DB00945,TAPBP,C4231362,Acetylsalicylic acid,Reduced forced expiratory volume in 1 second (FEV1)
+DB00945,PTGER3,C0004096,Acetylsalicylic acid,Asthma
+DB00945,NAT2,C0004096,Acetylsalicylic acid,Asthma
+DB00945,TBXAS1,C0004096,Acetylsalicylic acid,Asthma
+DB00945,SLC6A12,C0004096,Acetylsalicylic acid,Asthma
+DB00945,CYP2D6,C0017181,Acetylsalicylic acid,Gastrointestinal Hemorrhage
+DB01072,UGT1A1,C0392525,Atazanavir,Nephrolithiasis
+DB01072,ABCB1,C0020433,Atazanavir,Hyperbilirubinemia
+DB01072,UGT1A3,C0020433,Atazanavir,Hyperbilirubinemia
+DB01072,UGT1A7,C0020433,Atazanavir,Hyperbilirubinemia
+DB01072,UGT1A1,C0020433,Atazanavir,Hyperbilirubinemia
+DB00335,NR1H3,C1320716,Atenolol,Cardiovascular event
+DB00335,GRK4,C1320716,Atenolol,Cardiovascular event
+DB00335,DPYS,C0020456,Atenolol,Hyperglycemia
+DB00335,ABCB1,C4015589,Atenolol,Hypercholesterolemia (disorder)
+DB00335,PTGS2,C4015589,Atenolol,Hypercholesterolemia (disorder)
+DB00335,PLA2G4A,C4015589,Atenolol,Hypercholesterolemia (disorder)
+DB00335,FTO,C4015589,Atenolol,Hypercholesterolemia (disorder)
+DB00335,PRKCB,C0020456,Atenolol,Hyperglycemia
+DB00335,PLEKHH2,C0011849,Atenolol,Diabetes Mellitus
+DB00335,ADRB2,C0020557,Atenolol,Hypertriglyceridemia
+DB00335,PROX1,C0011849,Atenolol,Diabetes Mellitus
+DB01076,COQ2,C3552487,Atorvastatin,Myopathy
+DB01076,ABCB1,C0231528,Atorvastatin,Myalgia
+DB01076,SLCO1B1,C3552487,Atorvastatin,Myopathy
+DB01076,HTR3B,C0231528,Atorvastatin,Myalgia
+DB01076,HTR7,C0231528,Atorvastatin,Myalgia
+DB01076,RYR2,C0231528,Atorvastatin,Myalgia
+DB01076,HLA-DRB1,C3552487,Atorvastatin,Myopathy
+DB01076,ABCB1,C0860207,Atorvastatin,Drug-Induced Liver Disease
+DB00993,NUDT15,C0010828,Azathioprine,Cytopenia
+DB00993,FTO,C0023530,Azathioprine,Leukopenia
+DB00993,FTO,C0027947,Azathioprine,Neutropenia
+DB00993,TPMT,C0815080,Azathioprine,organ rejection
+DB00993,NUDT15,C0854467,Azathioprine,Myelosuppression
+DB00993,HLA-DQA1,C0030305,Azathioprine,Pancreatitis
+DB00993,HLA-DRB1,C0030305,Azathioprine,Pancreatitis
+DB00993,ABCC4,C0023530,Azathioprine,Leukopenia
+DB00290,BLMH,C0002170,Bleomycin,Alopecia
+DB00290,BLMH,C0030193,Bleomycin,Pain
+DB00290,ERCC1,C0042963,Bleomycin,Vomiting
+DB00290,ERCC2,C0002871,Bleomycin,Anemia
+DB00290,GSTP1,C0027497,Bleomycin,Nausea
+DB00290,ERCC1,C0027947,Bleomycin,Neutropenia
+DB00290,ABCB1,C0042963,Bleomycin,Vomiting
+DB00290,CYP3A4,C0002170,Bleomycin,Alopecia
+DB00290,ERCC2,C0002170,Bleomycin,Alopecia
+DB00290,ABCB1,C0011991,Bleomycin,Diarrhea
+DB00290,ERCC2,C0023530,Bleomycin,Leukopenia
+DB00188,CTLA4,C0151313,Bortezomib,Sensory neuropathy
+DB00921,PNOC,C0027609,Buprenorphine,Neonatal Abstinence Syndrome
+DB00921,COMT,C0027609,Buprenorphine,Neonatal Abstinence Syndrome
+DB00921,COMT,C0332575,Buprenorphine,Erythema
+DB01156,SACM1L,C0549622,Bupropion,Sexual Dysfunction
+DB01008,CTH,C0019156,Busulfan,Sinusoidal Obstruction Syndrome
+DB00201,ADORA2A,C0003467,Caffeine,Anxiety
+DB00201,CYP1A2,C1969971,Caffeine,Insomnia
+DB00201,CYP1A2,C0027051,Caffeine,Myocardial Infarction
+DB00201,CYP1A2,C0000786,Caffeine,Spontaneous abortion
+DB14011,KAT2B,C1510472,Nabiximols,Drug Dependence
+DB14011,OPRM1,C0006870,Nabiximols,Cannabis Dependence
+DB14011,FAAH,C0006870,Nabiximols,Cannabis Dependence
+DB14011,OPRM1,C0236969,Nabiximols,Substance-Related Disorders
+DB01101,CDA,C0549410,Capecitabine,Palmar-Plantar Erythrodysthesia
+DB01101,UMPS,C0027497,Capecitabine,Nausea
+DB01101,UMPS,C0042963,Capecitabine,Vomiting
+DB01101,TYMS,C0011991,Capecitabine,Diarrhea
+DB01101,CDA,C0011991,Capecitabine,Diarrhea
+DB01101,CDA,C0011175,Capecitabine,Dehydration
+DB01101,ABCB1,C0549410,Capecitabine,Palmar-Plantar Erythrodysthesia
+DB01101,CES1,C0013221,Capecitabine,Drug Toxicity
+DB01101,DPYD,C0011991,Capecitabine,Diarrhea
+DB01101,ENOSF1,C0549410,Capecitabine,Palmar-Plantar Erythrodysthesia
+DB01101,DPYD,C0549410,Capecitabine,Palmar-Plantar Erythrodysthesia
+DB01101,CDA,C0020433,Capecitabine,Hyperbilirubinemia
+DB01101,DPYD,C0020433,Capecitabine,Hyperbilirubinemia
+DB01101,SLC22A7,C0011991,Capecitabine,Diarrhea
+DB01101,ABCB1,C0027947,Capecitabine,Neutropenia
+DB01101,UMPS,C0004093,Capecitabine,Asthenia
+DB01101,TYMS,C0004093,Capecitabine,Asthenia
+DB01101,TYMS,C0027497,Capecitabine,Nausea
+DB01101,TYMS,C0042963,Capecitabine,Vomiting
+DB00564,HLA-B,C0038325,Carbamazepine,Stevens-Johnson Syndrome
+DB00564,HLA-B,C0014518,Carbamazepine,Toxic Epidermal Necrolysis
+DB00564,HLA-A,C1869024,Carbamazepine,Severe cutaneous adverse reactions (SMQ)
+DB00564,HSPA1A,C2220378,Carbamazepine,severe allergic reaction
+DB00564,HSPA1L,C2220378,Carbamazepine,severe allergic reaction
+DB00564,HLA-B,C1869024,Carbamazepine,Severe cutaneous adverse reactions (SMQ)
+DB00564,LTA,C3541994,Carbamazepine,Drug Hypersensitivity Syndrome
+DB00564,TNF,C3541994,Carbamazepine,Drug Hypersensitivity Syndrome
+DB00564,ABCC2,C0237834,Carbamazepine,Resistance (Psychotherapeutic)
+DB00564,HSPA1L,C3541994,Carbamazepine,Drug Hypersensitivity Syndrome
+DB00564,HLA-DRB1,C0423791,Carbamazepine,Maculopapular Lesion
+DB00564,HLA-C,C0014518,Carbamazepine,Toxic Epidermal Necrolysis
+DB00564,HLA-C,C0038325,Carbamazepine,Stevens-Johnson Syndrome
+DB00564,HLA-A,C0014518,Carbamazepine,Toxic Epidermal Necrolysis
+DB00564,HLA-A,C0038325,Carbamazepine,Stevens-Johnson Syndrome
+DB00389,HLA-B,C0001824,Carbimazole,Agranulocytosis
+DB00958,OPRM1,C0235032,Carboplatin,Neurotoxicity Syndromes
+DB00958,BCL2,C0235032,Carboplatin,Neurotoxicity Syndromes
+DB00958,SOX10,C0235032,Carboplatin,Neurotoxicity Syndromes
+DB00958,ATP7B,C1142499,Carboplatin,Gastrointestinal toxicity
+DB00958,SCN10A,C1142499,Carboplatin,Gastrointestinal toxicity
+DB00958,VEGFA,C1142499,Carboplatin,Gastrointestinal toxicity
+DB00958,GSR,C1142499,Carboplatin,Gastrointestinal toxicity
+DB00958,SLCO1B3,C0002871,Carboplatin,Anemia
+DB00958,SLCO1B3,C0040034,Carboplatin,Thrombocytopenia
+DB00958,CYP3A5,C0023530,Carboplatin,Leukopenia
+DB00958,CYP3A5,C0027947,Carboplatin,Neutropenia
+DB00958,ATAT1,C0040034,Carboplatin,Thrombocytopenia
+DB00958,PPP1R18,C0040034,Carboplatin,Thrombocytopenia
+DB00958,CDSN,C0040034,Carboplatin,Thrombocytopenia
+DB00958,PSORS1C1,C0040034,Carboplatin,Thrombocytopenia
+DB00958,HLA-C,C0040034,Carboplatin,Thrombocytopenia
+DB00958,MUCL3,C0040034,Carboplatin,Thrombocytopenia
+DB00958,PRRC2A,C0040034,Carboplatin,Thrombocytopenia
+DB00958,TNF,C0040034,Carboplatin,Thrombocytopenia
+DB00958,MSH5,C0040034,Carboplatin,Thrombocytopenia
+DB00958,DOCK8,C0040034,Carboplatin,Thrombocytopenia
+DB00958,CYP2C8,C0040034,Carboplatin,Thrombocytopenia
+DB00958,SERPINA5,C0040034,Carboplatin,Thrombocytopenia
+DB00958,XYLT2,C0040034,Carboplatin,Thrombocytopenia
+DB00958,ETS2,C0040034,Carboplatin,Thrombocytopenia
+DB00958,C6orf15,C0040034,Carboplatin,Thrombocytopenia
+DB00958,SERPINC1,C0040034,Carboplatin,Thrombocytopenia
+DB00482,CYP2C9,C0017181,Celecoxib,Gastrointestinal Hemorrhage
+DB00482,PTGER4,C1142499,Celecoxib,Gastrointestinal toxicity
+DB00482,PTGES,C0876994,Celecoxib,Cardiotoxicity
+DB00482,IL23R,C0001430,Celecoxib,Adenoma
+DB00439,RYR2,C0035410,Cerivastatin,Rhabdomyolysis
+DB00439,SLCO1B1,C0035410,Cerivastatin,Rhabdomyolysis
+DB00446,G6PD,C0019054,Chloramphenicol,Hemolysis (disorder)
+DB00608,G6PD,C0019054,Chloroquine,Hemolysis (disorder)
+DB00880,HMGCS2,C0020456,Chlorothiazide,Hyperglycemia
+DB12314,G6PD,C0019054,Chlorproguanil,Hemolysis (disorder)
+DB00477,CYP1A2,C0686347,Chlorpromazine,Tardive Dyskinesia
+DB00537,G6PD,C0002871,Ciprofloxacin,Anemia
+DB00515,TMEM43,C0027947,Cisplatin,Neutropenia
+DB00515,XPC,C0027947,Cisplatin,Neutropenia
+DB00515,BLMH,C0002170,Cisplatin,Alopecia
+DB00515,BLMH,C0030193,Cisplatin,Pain
+DB00515,AQP1,C0023530,Cisplatin,Leukopenia
+DB00515,ABCC3,C0235280,Cisplatin,Ototoxicity
+DB00515,SLC31A1,C0235280,Cisplatin,Ototoxicity
+DB00515,ERCC1,C0042963,Cisplatin,Vomiting
+DB00515,ERCC1,C0599918,Cisplatin,Renal Toxicity
+DB00515,GSTM1,C0235280,Cisplatin,Ototoxicity
+DB00515,GSTT1,C0235280,Cisplatin,Ototoxicity
+DB00515,ERCC2,C0002871,Cisplatin,Anemia
+DB00515,GSTP1,C0027497,Cisplatin,Nausea
+DB00515,ERCC1,C0027947,Cisplatin,Neutropenia
+DB00515,TPMT,C0235280,Cisplatin,Ototoxicity
+DB00515,COMT,C0235280,Cisplatin,Ototoxicity
+DB00515,GSTM3,C1142499,Cisplatin,Gastrointestinal toxicity
+DB00515,GSTA1,C0002871,Cisplatin,Anemia
+DB00515,XPC,C0235280,Cisplatin,Ototoxicity
+DB00515,LRP2,C0235280,Cisplatin,Ototoxicity
+DB00515,ABCB1,C0042963,Cisplatin,Vomiting
+DB00515,CYP3A4,C0002170,Cisplatin,Alopecia
+DB00515,NAT2,C0002871,Cisplatin,Anemia
+DB00515,LIG3,C0027947,Cisplatin,Neutropenia
+DB00515,MUTYH,C0027947,Cisplatin,Neutropenia
+DB00515,EPHX1,C0599918,Cisplatin,Renal Toxicity
+DB00515,RAD52,C0027947,Cisplatin,Neutropenia
+DB00515,OTOS,C0235280,Cisplatin,Ototoxicity
+DB00515,ERCC1,C0333355,Cisplatin,Mucositis
+DB00515,ERCC2,C0002170,Cisplatin,Alopecia
+DB00515,GSTP1,C0876994,Cisplatin,Cardiotoxicity
+DB00515,ERCC2,C0599918,Cisplatin,Renal Toxicity
+DB00515,CLCN6,C0599918,Cisplatin,Renal Toxicity
+DB00515,MTHFR,C0599918,Cisplatin,Renal Toxicity
+DB00515,SLC22A2,C0235280,Cisplatin,Ototoxicity
+DB00515,ACYP2,C0235280,Cisplatin,Ototoxicity
+DB00515,GSTP1,C0235280,Cisplatin,Ototoxicity
+DB00515,SLC16A5,C0235280,Cisplatin,Ototoxicity
+DB00515,COMT,C0599918,Cisplatin,Renal Toxicity
+DB00515,SLC22A2,C0599918,Cisplatin,Renal Toxicity
+DB00515,GSTM3,C0040034,Cisplatin,Thrombocytopenia
+DB00515,GSTM3,C0002871,Cisplatin,Anemia
+DB00515,GSTM3,C0442874,Cisplatin,Neuropathy
+DB00515,AQP1,C0040034,Cisplatin,Thrombocytopenia
+DB00515,AQP1,C0002871,Cisplatin,Anemia
+DB00515,ERCC2,C0023530,Cisplatin,Leukopenia
+DB00515,AQP1,C0002170,Cisplatin,Alopecia
+DB00515,ESR1,C0004509,Cisplatin,Azoospermia
+DB00215,HTR2A,C0549622,Citalopram,Sexual Dysfunction
+DB00215,HTR2A,C0027497,Citalopram,Nausea
+DB00215,HTR2A,C0042963,Citalopram,Vomiting
+DB00215,PAPLN,C0424000,Citalopram,Suicidal Ideation
+DB00215,GRIA3,C0424000,Citalopram,Suicidal Ideation
+DB00215,CACNA1C,C0011581,Citalopram,Depressive disorder
+DB00215,CACNA1C,C0424000,Citalopram,Suicidal Ideation
+DB00215,HTR1B,C2215663,Citalopram,agitated affect
+DB00766,HLA-DQB1,C0860207,Clavulanic acid,Drug-Induced Liver Disease
+DB00766,HLA-B,C0860207,Clavulanic acid,Drug-Induced Liver Disease
+DB01190,HLA-B,C1869024,Clindamycin,Severe cutaneous adverse reactions (SMQ)
+DB01242,FKBP5,C0424000,Clomipramine,Suicidal Ideation
+DB01242,ABCB1,C3277399,Clomipramine,Depression
+DB01242,HTR1B,C0424000,Clomipramine,Suicidal Ideation
+DB01242,SLC6A4,C0014130,Clomipramine,Endocrine System Disorder
+DB00758,CYP2C19,C0019080,Clopidogrel,Hemorrhage
+DB00758,NOS3,C1739098,Clopidogrel,In-stent arterial restenosis
+DB00758,ABCB1,C0019080,Clopidogrel,Hemorrhage
+DB00363,MC4R,C0043094,Clozapine,Weight Gain
+DB00363,FAAH,C0043094,Clozapine,Weight Gain
+DB00363,SH2B1,C0023824,Clozapine,LDL Cholesterol Lipoproteins
+DB00363,DRD2,C0043094,Clozapine,Weight Gain
+DB00363,HTR2C,C0524620,Clozapine,Metabolic Syndrome
+DB00363,GLP1R,C0043094,Clozapine,Weight Gain
+DB00363,CNR1,C0043094,Clozapine,Weight Gain
+DB00363,TBC1D1,C0043094,Clozapine,Weight Gain
+DB00363,MTHFR,C0043094,Clozapine,Weight Gain
+DB00363,HLA-DRB3,C0001824,Clozapine,Agranulocytosis
+DB00363,C3,C0524620,Clozapine,Metabolic Syndrome
+DB00363,ABCB1,C0001824,Clozapine,Agranulocytosis
+DB00363,ABCB1,C0027947,Clozapine,Neutropenia
+DB00363,GSTM1,C0027947,Clozapine,Neutropenia
+DB00363,GSTT1,C0027947,Clozapine,Neutropenia
+DB00363,HLA-DRB1,C0001824,Clozapine,Agranulocytosis
+DB00363,HTR2C,C0043094,Clozapine,Weight Gain
+DB00907,OPRM1,C0236736,Cocaine,Cocaine-Related Disorders
+DB00907,OPRM1,C0236969,Cocaine,Substance-Related Disorders
+DB00907,KAT2B,C1510472,Cocaine,Drug Dependence
+DB00907,OPRK1,C0236736,Cocaine,Cocaine-Related Disorders
+DB00907,DRD2,C0011065,Cocaine,Dead
+DB00907,GABRA2,C0236736,Cocaine,Cocaine-Related Disorders
+DB00907,OPRM1,C0019337,Cocaine,Heroin Dependence
+DB00907,SYT1,C0236736,Cocaine,Cocaine-Related Disorders
+DB00907,CHRNA5,C0236736,Cocaine,Cocaine-Related Disorders
+DB00907,CHRNA3,C0236736,Cocaine,Cocaine-Related Disorders
+DB00318,ABCB1,C0151559,Codeine,Central nervous system depression (disorder)
+DB00318,CYP2D6,C0027412,Codeine,Opioid-Related Disorders
+DB00286,SULT1A1,C0476089,Conjugated estrogens,Endometrial Carcinoma
+DB00531,CYP2C19,C0023530,Cyclophosphamide,Leukopenia
+DB00531,CYP2B6,C0019156,Cyclophosphamide,Sinusoidal Obstruction Syndrome
+DB00531,CYP2C19,C0029928,Cyclophosphamide,Ovarian Disorder
+DB00531,CYP2C19,C1142499,Cyclophosphamide,Gastrointestinal toxicity
+DB00531,CYP2C19,C0018939,Cyclophosphamide,Hematologic and Lymphocytic Disorder
+DB00531,PIGB,C0023530,Cyclophosphamide,Leukopenia
+DB00531,PIGB,C0027947,Cyclophosphamide,Neutropenia
+DB00531,CYP1B1,C0027497,Cyclophosphamide,Nausea
+DB00531,ABCG2,C0002871,Cyclophosphamide,Anemia
+DB00531,GSTP1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,ERCC1,C0599918,Cyclophosphamide,Renal Toxicity
+DB00531,TP53,C0027947,Cyclophosphamide,Neutropenia
+DB00531,ALDH3A1,C0002871,Cyclophosphamide,Anemia
+DB00531,ALDH3A1,C0023530,Cyclophosphamide,Leukopenia
+DB00531,CCNK,C0027947,Cyclophosphamide,Neutropenia
+DB00531,PIK3R2,C0027947,Cyclophosphamide,Neutropenia
+DB00531,CYP2C19,C0027947,Cyclophosphamide,Neutropenia
+DB00531,ABCC2,C0002871,Cyclophosphamide,Anemia
+DB00531,ABCC2,C0027497,Cyclophosphamide,Nausea
+DB00531,ABCC2,C0027947,Cyclophosphamide,Neutropenia
+DB00531,ATM,C0027497,Cyclophosphamide,Nausea
+DB00531,ATM,C0042963,Cyclophosphamide,Vomiting
+DB00531,ERCC1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,ERCC1,C0002871,Cyclophosphamide,Anemia
+DB00531,CBR1,C0042963,Cyclophosphamide,Vomiting
+DB00531,XRCC1,C0027497,Cyclophosphamide,Nausea
+DB00531,GSTP1,C0027497,Cyclophosphamide,Nausea
+DB00531,ABCB1,C0002871,Cyclophosphamide,Anemia
+DB00531,GSTM3,C1142499,Cyclophosphamide,Gastrointestinal toxicity
+DB00531,GSTA1,C0002871,Cyclophosphamide,Anemia
+DB00531,CYP2B6,C1568868,Cyclophosphamide,Oral Mucositis
+DB00531,CYP3A4,C0747102,Cyclophosphamide,Ovarian failure
+DB00531,CYP2B6,C0085692,Cyclophosphamide,Hemorrhagic cystitis
+DB00531,ABCC4,C0027947,Cyclophosphamide,Neutropenia
+DB00531,ABCC4,C0023530,Cyclophosphamide,Leukopenia
+DB00531,ABCC4,C1142499,Cyclophosphamide,Gastrointestinal toxicity
+DB00531,CBR3,C0027947,Cyclophosphamide,Neutropenia
+DB00531,IRS1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,GNL3,C0027947,Cyclophosphamide,Neutropenia
+DB00531,HMMR,C0027947,Cyclophosphamide,Neutropenia
+DB00531,PPP2R5D,C0027947,Cyclophosphamide,Neutropenia
+DB00531,PERP,C0027947,Cyclophosphamide,Neutropenia
+DB00531,CYP2C8,C0027947,Cyclophosphamide,Neutropenia
+DB00531,TP53AIP1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,NOS1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,FOXO1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,TOP2A,C0027947,Cyclophosphamide,Neutropenia
+DB00531,INSR,C0027947,Cyclophosphamide,Neutropenia
+DB00531,RBX1,C0027947,Cyclophosphamide,Neutropenia
+DB00531,NAT2,C0002871,Cyclophosphamide,Anemia
+DB00531,LIG3,C0027947,Cyclophosphamide,Neutropenia
+DB00531,MUTYH,C0027947,Cyclophosphamide,Neutropenia
+DB00531,EPHX1,C0599918,Cyclophosphamide,Renal Toxicity
+DB00531,RAD52,C0027947,Cyclophosphamide,Neutropenia
+DB00531,CYP1B1,C0151313,Cyclophosphamide,Sensory neuropathy
+DB00531,ABCB1,C0011991,Cyclophosphamide,Diarrhea
+DB00531,ABCB1,C0042963,Cyclophosphamide,Vomiting
+DB00531,PNPLA3,C0235378,Cyclophosphamide,Hepatotoxicity
+DB00531,SLCO1B1,C0002453,Cyclophosphamide,Amenorrhea
+DB00531,CTH,C0019156,Cyclophosphamide,Sinusoidal Obstruction Syndrome
+DB00531,DOK5,C0029445,Cyclophosphamide,Bone necrosis
+DB00531,BMP7,C0029445,Cyclophosphamide,Bone necrosis
+DB00531,GSTM3,C0040034,Cyclophosphamide,Thrombocytopenia
+DB00531,GSTM3,C0002871,Cyclophosphamide,Anemia
+DB00531,GSTM3,C0442874,Cyclophosphamide,Neuropathy
+DB00091,UGT1A8,C0011991,Cyclosporine,Diarrhea
+DB00091,CYP3A4,C0815080,Cyclosporine,organ rejection
+DB00091,TCF7L2,C0011849,Cyclosporine,Diabetes Mellitus
+DB00091,CRTC2,C0011849,Cyclosporine,Diabetes Mellitus
+DB00091,CTLA4,C0376480,Cyclosporine,Gingival Overgrowth
+DB00091,ABCB1,C0235032,Cyclosporine,Neurotoxicity Syndromes
+DB00091,CYP3A5,C0815080,Cyclosporine,organ rejection
+DB00987,CYP2E1,C0348754,Cytarabine,Toxic liver disease
+DB00987,SULT2B1,C0015967,Cytarabine,Fever
+DB00987,SLCO1B1,C0348754,Cytarabine,Toxic liver disease
+DB00987,SLC22A12,C0015967,Cytarabine,Fever
+DB00987,DOK5,C0029445,Cytarabine,Bone necrosis
+DB00987,BMP7,C0029445,Cytarabine,Bone necrosis
+DB14726,CES1,C0019080,Dabigatran,Hemorrhage
+DB00250,HLA-B,C1869024,Dapsone,Severe cutaneous adverse reactions (SMQ)
+DB00250,HLA-B,C3541994,Dapsone,Drug Hypersensitivity Syndrome
+DB00250,HLA-DRB1,C3541994,Dapsone,Drug Hypersensitivity Syndrome
+DB00250,G6PD,C0019054,Dapsone,Hemolysis (disorder)
+DB00250,HLA-A,C3541994,Dapsone,Drug Hypersensitivity Syndrome
+DB00694,RARG,C0876994,Daunorubicin,Cardiotoxicity
+DB00694,PNPLA3,C0235378,Daunorubicin,Hepatotoxicity
+DB00694,DOK5,C0029445,Daunorubicin,Bone necrosis
+DB00694,BMP7,C0029445,Daunorubicin,Bone necrosis
+DB01189,RYR1,C0024591,Desflurane,Malignant Hyperthermia Syndrome
+DB01189,CACNA1S,C0024591,Desflurane,Malignant Hyperthermia Syndrome
+DB00967,HRH1,C0344106,Desloratadine,Sedation
+DB01234,CTLA4,C0151313,Dexamethasone,Sensory neuropathy
+DB01234,SERPINE1,C0029445,Dexamethasone,Bone necrosis
+DB01234,DOK5,C0029445,Dexamethasone,Bone necrosis
+DB01234,BMP7,C0029445,Dexamethasone,Bone necrosis
+DB01576,DRD1,C0027497,Dextroamphetamine,Nausea
+DB01576,DRD1,C0424095,Dextroamphetamine,Social withdrawal
+DB00586,CYP2C9,C0017181,Diclofenac,Gastrointestinal Hemorrhage
+DB00586,PLA2G4A,C0042109,Diclofenac,Urticaria
+DB00586,TNFRSF11A,C0002994,Diclofenac,Angioedema
+DB00586,TNFRSF11A,C0042109,Diclofenac,Urticaria
+DB00586,PLCG1,C0002994,Diclofenac,Angioedema
+DB00900,XDH,CL1779931,Didanosine,"PORTAL HYPERTENSION, NONCIRRHOTIC, 1"
+DB00900,NT5C2,CL1779931,Didanosine,"PORTAL HYPERTENSION, NONCIRRHOTIC, 1"
+DB06782,G6PD,C0019054,Dimercaprol,Hemolysis (disorder)
+DB01248,OPRM1,C0235032,Docetaxel,Neurotoxicity Syndromes
+DB01248,SLCO1B3,C0023530,Docetaxel,Leukopenia
+DB01248,BCL2,C0235032,Docetaxel,Neurotoxicity Syndromes
+DB01248,SOX10,C0235032,Docetaxel,Neurotoxicity Syndromes
+DB01248,ERCC2,C0027947,Docetaxel,Neutropenia
+DB01248,ERCC1,C0333355,Docetaxel,Mucositis
+DB01248,VAC14,C0442874,Docetaxel,Neuropathy
+DB01248,SLCO1B1,C0002453,Docetaxel,Amenorrhea
+DB01248,NR1I3,C0002871,Docetaxel,Anemia
+DB01248,NR1I3,C0027947,Docetaxel,Neutropenia
+DB01248,NR1I2,C0002871,Docetaxel,Anemia
+DB01248,RXRA,C0002871,Docetaxel,Anemia
+DB01248,HNF4A,C0002871,Docetaxel,Anemia
+DB01248,PPCDC,C0002453,Docetaxel,Amenorrhea
+DB00757,NOS1AP,C1969409,Dolasetron,Prolonged QTc
+DB00997,CYP2C19,C0023530,Doxorubicin,Leukopenia
+DB00997,CYP1B1,C0027497,Doxorubicin,Nausea
+DB00997,ABCG2,C0002871,Doxorubicin,Anemia
+DB00997,ALDH3A1,C0002871,Doxorubicin,Anemia
+DB00997,ALDH3A1,C0023530,Doxorubicin,Leukopenia
+DB00997,CYP2C19,C0027947,Doxorubicin,Neutropenia
+DB00997,ABCC2,C0002871,Doxorubicin,Anemia
+DB00997,ABCC2,C0027497,Doxorubicin,Nausea
+DB00997,ABCC2,C0027947,Doxorubicin,Neutropenia
+DB00997,ATM,C0027497,Doxorubicin,Nausea
+DB00997,ATM,C0042963,Doxorubicin,Vomiting
+DB00997,ERCC1,C0027947,Doxorubicin,Neutropenia
+DB00997,ERCC1,C0002871,Doxorubicin,Anemia
+DB00997,ERCC1,C0599918,Doxorubicin,Renal Toxicity
+DB00997,CBR1,C0042963,Doxorubicin,Vomiting
+DB00997,XRCC1,C0027497,Doxorubicin,Nausea
+DB00997,GSTP1,C0027497,Doxorubicin,Nausea
+DB00997,ABCB1,C0002871,Doxorubicin,Anemia
+DB00997,ABCC2,C0876994,Doxorubicin,Cardiotoxicity
+DB00997,NCF4,C0876994,Doxorubicin,Cardiotoxicity
+DB00997,ABCC1,C0876994,Doxorubicin,Cardiotoxicity
+DB00997,CYBA,C0876994,Doxorubicin,Cardiotoxicity
+DB00997,ERCC1,C0333355,Doxorubicin,Mucositis
+DB00997,GSTP1,C0876994,Doxorubicin,Cardiotoxicity
+DB00997,ERCC2,C0599918,Doxorubicin,Renal Toxicity
+DB00997,GSTP1,C0023530,Doxorubicin,Leukopenia
+DB00997,CLCN6,C0599918,Doxorubicin,Renal Toxicity
+DB00997,MTHFR,C0599918,Doxorubicin,Renal Toxicity
+DB00997,ABCB1,C0011991,Doxorubicin,Diarrhea
+DB00997,ABCB1,C0042963,Doxorubicin,Vomiting
+DB00997,RARG,C0876994,Doxorubicin,Cardiotoxicity
+DB00997,SLCO1B1,C0002453,Doxorubicin,Amenorrhea
+DB00997,DOK5,C0029445,Doxorubicin,Bone necrosis
+DB00997,BMP7,C0029445,Doxorubicin,Bone necrosis
+DB00625,HTR2A,C3536794,Efavirenz,Sadness
+DB00625,ABCG2,C0234458,Efavirenz,Dream disorder
+DB00625,IL10,C3541994,Efavirenz,Drug Hypersensitivity Syndrome
+DB00625,CYP2B6,C0348754,Efavirenz,Toxic liver disease
+DB00625,CYP2B6,C0007682,Efavirenz,Central Nervous System Disorder
+DB00584,BDKRB2,C0010200,Enalapril,Cough
+DB00584,SLCO1B1,C0010200,Enalapril,Cough
+DB00228,RYR1,C0024591,Enflurane,Malignant Hyperthermia Syndrome
+DB00228,CACNA1S,C0024591,Enflurane,Malignant Hyperthermia Syndrome
+DB00445,PIGB,C0023530,Epirubicin,Leukopenia
+DB00445,PIGB,C0027947,Epirubicin,Neutropenia
+DB00445,GSTP1,C0027947,Epirubicin,Neutropenia
+DB00445,TP53,C0027947,Epirubicin,Neutropenia
+DB00445,CCNK,C0027947,Epirubicin,Neutropenia
+DB00445,PIK3R2,C0027947,Epirubicin,Neutropenia
+DB00445,CBR3,C0027947,Epirubicin,Neutropenia
+DB00445,IRS1,C0027947,Epirubicin,Neutropenia
+DB00445,GNL3,C0027947,Epirubicin,Neutropenia
+DB00445,HMMR,C0027947,Epirubicin,Neutropenia
+DB00445,PPP2R5D,C0027947,Epirubicin,Neutropenia
+DB00445,PERP,C0027947,Epirubicin,Neutropenia
+DB00445,CYP2C8,C0027947,Epirubicin,Neutropenia
+DB00445,TP53AIP1,C0027947,Epirubicin,Neutropenia
+DB00445,NOS1,C0027947,Epirubicin,Neutropenia
+DB00445,FOXO1,C0027947,Epirubicin,Neutropenia
+DB00445,TOP2A,C0027947,Epirubicin,Neutropenia
+DB00445,INSR,C0027947,Epirubicin,Neutropenia
+DB00445,RBX1,C0027947,Epirubicin,Neutropenia
+DB00445,CYP1B1,C0151313,Epirubicin,Sensory neuropathy
+DB00445,SLCO1B1,C0002453,Epirubicin,Amenorrhea
+DB00530,EGFR,C0011991,Erlotinib,Diarrhea
+DB01175,BDNF,C0424000,Escitalopram,Suicidal Ideation
+DB01175,HTR1B,C0009241,Escitalopram,Cognitive Disorder
+DB01175,HTR2A,C0009241,Escitalopram,Cognitive Disorder
+DB01175,HTR2A,C0549622,Escitalopram,Sexual Dysfunction
+DB00330,GSTT1,C0235378,Ethambutol,Hepatotoxicity
+DB00330,GSTM1,C0235378,Ethambutol,Hepatotoxicity
+DB00330,TNF,C0348754,Ethambutol,Toxic liver disease
+DB00330,CYP2B6,C0860207,Ethambutol,Drug-Induced Liver Disease
+DB00330,NAT2,C0235378,Ethambutol,Hepatotoxicity
+DB00330,CYP2C19,C0423791,Ethambutol,Maculopapular Lesion
+DB00330,CYP2C9,C0423791,Ethambutol,Maculopapular Lesion
+DB00898,ARID4A,C0001973,Ethanol,Alcohol Dependence
+DB00898,ADH1B,C0001973,Ethanol,Alcohol Dependence
+DB00898,ALDH2,C0001973,Ethanol,Alcohol Dependence
+DB00898,PIP5K1C,C0001973,Ethanol,Alcohol Dependence
+DB00898,OPRM1,C0001973,Ethanol,Alcohol Dependence
+DB00898,OPRM1,C0236969,Ethanol,Substance-Related Disorders
+DB00898,CHRNA4,C0001973,Ethanol,Alcohol Dependence
+DB00898,ANKK1,C0001973,Ethanol,Alcohol Dependence
+DB00898,DRD2,C0001973,Ethanol,Alcohol Dependence
+DB00898,CRHBP,C0001973,Ethanol,Alcohol Dependence
+DB00898,PNPLA3,C0001973,Ethanol,Alcohol Dependence
+DB00898,ACSS2,C0001973,Ethanol,Alcohol Dependence
+DB00898,DRD2,C1510472,Ethanol,Drug Dependence
+DB00898,SLC6A3,C0001973,Ethanol,Alcohol Dependence
+DB00898,MAP2K4,C0001973,Ethanol,Alcohol Dependence
+DB00898,TAS2R16,C0001973,Ethanol,Alcohol Dependence
+DB00898,OPRK1,C0001973,Ethanol,Alcohol Dependence
+DB00898,RABGAP1L,C0001973,Ethanol,Alcohol Dependence
+DB00898,ANKS1B,C0001973,Ethanol,Alcohol Dependence
+DB00898,CYP2E1,C0001973,Ethanol,Alcohol Dependence
+DB00898,SLC6A4,C0001973,Ethanol,Alcohol Dependence
+DB00898,CACNA1C,C0001973,Ethanol,Alcohol Dependence
+DB00898,PDE4B,C0001973,Ethanol,Alcohol Dependence
+DB00898,GCKR,C0001973,Ethanol,Alcohol Dependence
+DB00898,THSD7B,C0001973,Ethanol,Alcohol Dependence
+DB00898,CADM2,C0001973,Ethanol,Alcohol Dependence
+DB00898,ADH1C,C0001973,Ethanol,Alcohol Dependence
+DB00898,SLC39A8,C0001973,Ethanol,Alcohol Dependence
+DB00898,DPP6,C0001973,Ethanol,Alcohol Dependence
+DB00898,MED19,C0001973,Ethanol,Alcohol Dependence
+DB00898,TMX2,C0001973,Ethanol,Alcohol Dependence
+DB00898,SLC4A8,C0001973,Ethanol,Alcohol Dependence
+DB00898,TNRC6A,C0001973,Ethanol,Alcohol Dependence
+DB00898,FTO,C0001973,Ethanol,Alcohol Dependence
+DB00898,FUT2,C0001973,Ethanol,Alcohol Dependence
+DB00773,BLMH,C0002170,Etoposide,Alopecia
+DB00773,BLMH,C0030193,Etoposide,Pain
+DB00773,ERCC1,C0042963,Etoposide,Vomiting
+DB00773,ERCC2,C0002871,Etoposide,Anemia
+DB00773,GSTP1,C0027497,Etoposide,Nausea
+DB00773,ERCC1,C0027947,Etoposide,Neutropenia
+DB00773,ABCB1,C0042963,Etoposide,Vomiting
+DB00773,CYP3A4,C0002170,Etoposide,Alopecia
+DB00773,ERCC2,C0002170,Etoposide,Alopecia
+DB00773,ERCC2,C0023530,Etoposide,Leukopenia
+DB01590,PIK3R1,C0020456,Everolimus,Hyperglycemia
+DB01590,PIK3R1,C0023530,Everolimus,Leukopenia
+DB01590,ABCB1,C0024312,Everolimus,Lymphopenia
+DB01590,ABCB1,C0333355,Everolimus,Mucositis
+DB00990,CYP19A1,C1411888,Exemestane,Vasomotor disturbance
+DB00990,ESR1,C0877225,Exemestane,Decreased Bone Density
+DB00990,MAP4K4,C0016658,Exemestane,Fracture
+DB00990,CYP19A1,C0877225,Exemestane,Decreased Bone Density
+DB19311,SCNN1B,C0013604,farglitazar,Edema
+DB00813,COMT,C0332575,Fentanyl,Erythema
+DB00813,OPRM1,C0027497,Fentanyl,Nausea
+DB00813,OPRM1,C0042963,Fentanyl,Vomiting
+DB00813,OPRM1,C2830004,Fentanyl,Somnolence
+DB00813,COMT,C2830004,Fentanyl,Somnolence
+DB00813,ABCB1,C0009806,Fentanyl,Constipation
+DB00813,ABCB1,C0235063,Fentanyl,Respiratory Depression
+DB00813,ADRB2,C0020649,Fentanyl,Hypotension
+DB00813,MYD88,CL473772,Fentanyl,Cognitive Dysfunction
+DB00301,HLA-B,C0860207,Flucloxacillin,Drug-Induced Liver Disease
+DB00301,NR1I2,C0348754,Flucloxacillin,Toxic liver disease
+DB01073,CYP2E1,C0348754,Fludarabine,Toxic liver disease
+DB01073,SULT2B1,C0015967,Fludarabine,Fever
+DB01073,SLCO1B1,C0348754,Fludarabine,Toxic liver disease
+DB01073,SLC22A12,C0015967,Fludarabine,Fever
+DB00544,CYP2C19,C0023530,Fluorouracil,Leukopenia
+DB00544,PIGB,C0023530,Fluorouracil,Leukopenia
+DB00544,PIGB,C0027947,Fluorouracil,Neutropenia
+DB00544,CYP1B1,C0027497,Fluorouracil,Nausea
+DB00544,ABCG2,C0002871,Fluorouracil,Anemia
+DB00544,ABCC11,C0023530,Fluorouracil,Leukopenia
+DB00544,ERCC1,C0027947,Fluorouracil,Neutropenia
+DB00544,ABCC2,C0040034,Fluorouracil,Thrombocytopenia
+DB00544,ABCC2,C0235032,Fluorouracil,Neurotoxicity Syndromes
+DB00544,TP53,C0027947,Fluorouracil,Neutropenia
+DB00544,ALDH3A1,C0002871,Fluorouracil,Anemia
+DB00544,ALDH3A1,C0023530,Fluorouracil,Leukopenia
+DB00544,CCNK,C0027947,Fluorouracil,Neutropenia
+DB00544,PIK3R2,C0027947,Fluorouracil,Neutropenia
+DB00544,CYP2C19,C0027947,Fluorouracil,Neutropenia
+DB00544,ABCC2,C0002871,Fluorouracil,Anemia
+DB00544,ABCC2,C0027497,Fluorouracil,Nausea
+DB00544,ABCC2,C0027947,Fluorouracil,Neutropenia
+DB00544,ATM,C0027497,Fluorouracil,Nausea
+DB00544,ATM,C0042963,Fluorouracil,Vomiting
+DB00544,ERCC1,C0002871,Fluorouracil,Anemia
+DB00544,ERCC1,C0599918,Fluorouracil,Renal Toxicity
+DB00544,CBR1,C0042963,Fluorouracil,Vomiting
+DB00544,XRCC1,C0027497,Fluorouracil,Nausea
+DB00544,GSTP1,C0027497,Fluorouracil,Nausea
+DB00544,ABCB1,C0002871,Fluorouracil,Anemia
+DB00544,GSTP1,C0018939,Fluorouracil,Hematologic and Lymphocytic Disorder
+DB00544,ABCB1,C0011991,Fluorouracil,Diarrhea
+DB00544,CBR3,C0027947,Fluorouracil,Neutropenia
+DB00544,IRS1,C0027947,Fluorouracil,Neutropenia
+DB00544,GNL3,C0027947,Fluorouracil,Neutropenia
+DB00544,HMMR,C0027947,Fluorouracil,Neutropenia
+DB00544,PPP2R5D,C0027947,Fluorouracil,Neutropenia
+DB00544,PERP,C0027947,Fluorouracil,Neutropenia
+DB00544,CYP2C8,C0027947,Fluorouracil,Neutropenia
+DB00544,TP53AIP1,C0027947,Fluorouracil,Neutropenia
+DB00544,NOS1,C0027947,Fluorouracil,Neutropenia
+DB00544,FOXO1,C0027947,Fluorouracil,Neutropenia
+DB00544,TOP2A,C0027947,Fluorouracil,Neutropenia
+DB00544,INSR,C0027947,Fluorouracil,Neutropenia
+DB00544,RBX1,C0027947,Fluorouracil,Neutropenia
+DB00544,ABCC5,C0011991,Fluorouracil,Diarrhea
+DB00544,ABCG1,C0027947,Fluorouracil,Neutropenia
+DB00544,SLCO1B1,C0002453,Fluorouracil,Amenorrhea
+DB00472,HTR2A,C0549622,Fluoxetine,Sexual Dysfunction
+DB00623,CYP1A2,C0686347,Fluphenazine,Tardive Dyskinesia
+DB06623,HLA-DRB1,C0860207,Flupirtine,Drug-Induced Liver Disease
+DB06623,HLA-DQB1,C0860207,Flupirtine,Drug-Induced Liver Disease
+DB01095,SLCO1B1,C3552487,Fluvastatin,Myopathy
+DB01095,HLA-DRB1,C3552487,Fluvastatin,Myopathy
+DB00176,MDGA2,C0549622,Fluvoxamine,Sexual Dysfunction
+DB00176,HTR2A,C1142499,Fluvoxamine,Gastrointestinal toxicity
+DB00317,ABCB1,C0011991,Gefitinib,Diarrhea
+DB00317,ABCG2,C0011991,Gefitinib,Diarrhea
+DB00317,RELA,C0348754,Gefitinib,Toxic liver disease
+DB00317,IKBKE,C0011991,Gefitinib,Diarrhea
+DB00317,IKBKE,C4227880,Gefitinib,Skin Rash
+DB00317,NFKBIA,C0011991,Gefitinib,Diarrhea
+DB00317,NFKBIA,C0348754,Gefitinib,Toxic liver disease
+DB00317,IKBKB,C4227880,Gefitinib,Skin Rash
+DB00317,NFKBIB,C0348754,Gefitinib,Toxic liver disease
+DB00317,SIRT2,C0348754,Gefitinib,Toxic liver disease
+DB00317,NR1H2,C0011991,Gefitinib,Diarrhea
+DB00317,TAB2,C0011991,Gefitinib,Diarrhea
+DB00317,NFKBIA,C4227880,Gefitinib,Skin Rash
+DB00441,CDA,C0027947,Gemcitabine,Neutropenia
+DB00441,CDA,C0027497,Gemcitabine,Nausea
+DB00441,POLR2A,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,SLC29A1,C0027947,Gemcitabine,Neutropenia
+DB00441,DCK,C0027947,Gemcitabine,Neutropenia
+DB00441,RRM1,C0027497,Gemcitabine,Nausea
+DB00441,DAPK1,C0023530,Gemcitabine,Leukopenia
+DB00441,SLC28A1,C0027947,Gemcitabine,Neutropenia
+DB00441,SLC28A1,CL1773881,Gemcitabine,Hematologic Toxicity
+DB00441,PPCDC,C0002453,Gemcitabine,Amenorrhea
+DB00441,ATAT1,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,PPP1R18,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,CDSN,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,PSORS1C1,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,HLA-C,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,MUCL3,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,PRRC2A,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,TNF,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,MSH5,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,DOCK8,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,CYP2C8,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,SERPINA5,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,XYLT2,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,ETS2,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,C6orf15,C0040034,Gemcitabine,Thrombocytopenia
+DB00441,SERPINC1,C0040034,Gemcitabine,Thrombocytopenia
+DB00222,NOS1AP,C0020615,Glimepiride,Hypoglycemia
+DB01067,NOS1AP,C0020615,Glipizide,Hypoglycemia
+DB01016,G6PD,C0002871,Glyburide,Anemia
+DB01016,G6PD,C0019054,Glyburide,Hemolysis (disorder)
+DB01016,NOS1AP,C0020615,Glyburide,Hypoglycemia
+DB01016,SCNN1B,C0013604,Glyburide,Edema
+DB00889,NOS1AP,C1969409,Granisetron,Prolonged QTc
+DB00502,MC4R,C0043094,Haloperidol,Weight Gain
+DB00502,MC4R,C0020557,Haloperidol,Hypertriglyceridemia
+DB00502,FAAH,C0043094,Haloperidol,Weight Gain
+DB00502,COMT,C0015371,Haloperidol,Extrapyramidal Disorders
+DB00502,CNR1,C0043094,Haloperidol,Weight Gain
+DB01159,RYR1,C0024591,Halothane,Malignant Hyperthermia Syndrome
+DB01159,CACNA1S,C0024591,Halothane,Malignant Hyperthermia Syndrome
+DB01452,OPRM1,C0019337,Diamorphine,Heroin Dependence
+DB01452,DBH,C0025261,Diamorphine,Memory Disorders
+DB01452,OPRK1,C0019337,Diamorphine,Heroin Dependence
+DB01452,OPRM1,C0027412,Diamorphine,Opioid-Related Disorders
+DB01452,SOD2,C0019337,Diamorphine,Heroin Dependence
+DB01452,HTR3B,C0019337,Diamorphine,Heroin Dependence
+DB01452,ANKS1B,C0019337,Diamorphine,Heroin Dependence
+DB01452,CSNK1E,C0019337,Diamorphine,Heroin Dependence
+DB01452,GAL,C0019337,Diamorphine,Heroin Dependence
+DB01452,OPRM1,C0236736,Diamorphine,Cocaine-Related Disorders
+DB01452,DRD2,C0019337,Diamorphine,Heroin Dependence
+DB00999,KCNJ1,C0011849,Hydrochlorothiazide,Diabetes Mellitus
+DB00999,HMGCS2,C0020456,Hydrochlorothiazide,Hyperglycemia
+DB00999,TCF7L2,C0011849,Hydrochlorothiazide,Diabetes Mellitus
+DB00956,CYP2D6,C0027412,Hydrocodone,Opioid-Related Disorders
+DB01177,CYP2E1,C0348754,Idarubicin,Toxic liver disease
+DB01177,SULT2B1,C0015967,Idarubicin,Fever
+DB01177,SLCO1B1,C0348754,Idarubicin,Toxic liver disease
+DB01177,SLC22A12,C0015967,Idarubicin,Fever
+DB01177,NCF4,C0876994,Idarubicin,Cardiotoxicity
+DB01177,CYBA,C0876994,Idarubicin,Cardiotoxicity
+DB04946,CYP2D6,C1969409,Iloperidone,Prolonged QTc
+DB04946,NRG3,C0007222,Iloperidone,Cardiovascular Disorder
+DB04946,NUBPL,C0007222,Iloperidone,Cardiovascular Disorder
+DB04946,CELF4,C0007222,Iloperidone,Cardiovascular Disorder
+DB04946,CERKL,C0007222,Iloperidone,Cardiovascular Disorder
+DB00619,SLC22A5,C0151205,Imatinib,Periorbital edema
+DB00619,SLC22A1,C0009760,Imatinib,Conjunctival hemorrhage
+DB00619,EGFR,C0009760,Imatinib,Conjunctival hemorrhage
+DB00619,ABCB1,C0151205,Imatinib,Periorbital edema
+DB11783,BDKRB2,C0010200,Imidapril,Cough
+DB00224,UGT1A1,C0020433,Indinavir,Hyperbilirubinemia
+DB00762,ABCC2,C0011991,Irinotecan,Diarrhea
+DB00762,ABCG2,C0011991,Irinotecan,Diarrhea
+DB00762,UGT1A9,C0011991,Irinotecan,Diarrhea
+DB00762,SLCO1B1,C0027947,Irinotecan,Neutropenia
+DB00762,C8orf34,C0011991,Irinotecan,Diarrhea
+DB00762,TYMS,C0004093,Irinotecan,Asthenia
+DB00762,UGT1A1,C0027947,Irinotecan,Neutropenia
+DB00762,TOP1,C0027947,Irinotecan,Neutropenia
+DB00762,SEMA3C,C0027947,Irinotecan,Neutropenia
+DB00762,UGT1A9,C0027947,Irinotecan,Neutropenia
+DB00762,UGT1A6,C0027947,Irinotecan,Neutropenia
+DB00762,UGT1A7,C0042963,Irinotecan,Vomiting
+DB00762,UGT1A6,C0042963,Irinotecan,Vomiting
+DB00762,KCNQ5,C0011991,Irinotecan,Diarrhea
+DB00762,ABCC5,C0011991,Irinotecan,Diarrhea
+DB00762,ABCG1,C0027947,Irinotecan,Neutropenia
+DB00762,ABCC1,C0027947,Irinotecan,Neutropenia
+DB00762,TGFB1,C0011991,Irinotecan,Diarrhea
+DB00762,TGFBR2,C0011991,Irinotecan,Diarrhea
+DB00762,ABCB1,C0027947,Irinotecan,Neutropenia
+DB00762,UGT1A1,C0011991,Irinotecan,Diarrhea
+DB00753,RYR1,C0024591,Isoflurane,Malignant Hyperthermia Syndrome
+DB00753,CACNA1S,C0024591,Isoflurane,Malignant Hyperthermia Syndrome
+DB00951,NAT2,C0149969,Isoniazid,PHENYTOIN TOXICITY
+DB00951,NAT2,C0348754,Isoniazid,Toxic liver disease
+DB00951,GSTT1,C0235378,Isoniazid,Hepatotoxicity
+DB00951,GSTM1,C0235378,Isoniazid,Hepatotoxicity
+DB00951,BACH1,C0860207,Isoniazid,Drug-Induced Liver Disease
+DB00951,NAT2,C0860207,Isoniazid,Drug-Induced Liver Disease
+DB00951,TNF,C0348754,Isoniazid,Toxic liver disease
+DB00951,CYP2B6,C0860207,Isoniazid,Drug-Induced Liver Disease
+DB00951,NAT2,C0235378,Isoniazid,Hepatotoxicity
+DB00951,GSTP1,C0860207,Isoniazid,Drug-Induced Liver Disease
+DB00951,ABCB1,C0235378,Isoniazid,Hepatotoxicity
+DB00951,CYP2C19,C0423791,Isoniazid,Maculopapular Lesion
+DB00951,NOS2,C0348754,Isoniazid,Toxic liver disease
+DB00951,MAFK,C0860207,Isoniazid,Drug-Induced Liver Disease
+DB00951,CYP2C9,C0423791,Isoniazid,Maculopapular Lesion
+DB01009,CYP2C9,C0013395,Ketoprofen,Dyspepsia
+DB01009,CYP2D6,C0344106,Ketoprofen,Sedation
+DB00555,HLA-A,C0423791,Lamotrigine,Maculopapular Lesion
+DB00555,HLA-B,C0423791,Lamotrigine,Maculopapular Lesion
+DB00555,HLA-A,C0038325,Lamotrigine,Stevens-Johnson Syndrome
+DB00555,HLA-A,C0014518,Lamotrigine,Toxic Epidermal Necrolysis
+DB00555,HLA-B,C1869024,Lamotrigine,Severe cutaneous adverse reactions (SMQ)
+DB00555,HLA-B,C0038325,Lamotrigine,Stevens-Johnson Syndrome
+DB00555,HLA-B,C0014518,Lamotrigine,Toxic Epidermal Necrolysis
+DB01259,HLA-DRB1,C0348754,Lapatinib,Toxic liver disease
+DB01259,HLA-DQA1,C0348754,Lapatinib,Toxic liver disease
+DB01006,ESR1,C0026858,Letrozole,Musculoskeletal Pain
+DB01006,TNFRSF11B,C0005944,Letrozole,Metabolic Bone Disorder
+DB01006,TNFRSF11B,C0029456,Letrozole,Osteoporosis
+DB01006,ESR2,C0877225,Letrozole,Decreased Bone Density
+DB01006,ESR1,C0877225,Letrozole,Decreased Bone Density
+DB01006,CYP19A1,C0877225,Letrozole,Decreased Bone Density
+DB00650,ERCC1,C0027947,Leucovorin,Neutropenia
+DB00650,ABCC2,C0040034,Leucovorin,Thrombocytopenia
+DB00650,ABCC2,C0235032,Leucovorin,Neurotoxicity Syndromes
+DB00650,ABCC5,C0011991,Leucovorin,Diarrhea
+DB00650,ABCG1,C0027947,Leucovorin,Neutropenia
+DB01202,HLA-A,C0004936,Levetiracetam,Psychiatric Disorder
+DB01235,DRD2,C1142499,Levodopa,Gastrointestinal toxicity
+DB00279,HTR1B,C0424000,Liothyronine,Suicidal Ideation
+DB00722,BDKRB2,C0010200,Lisinopril,Cough
+DB00227,SLCO1B1,C3552487,Lovastatin,Myopathy
+DB00358,G6PD,C0019054,Mefloquine,Hemolysis (disorder)
+DB01042,CTLA4,C0151313,Melphalan,Sensory neuropathy
+DB01042,SLC7A5,C1142499,Melphalan,Gastrointestinal toxicity
+DB01033,NUDT15,C0023530,Mercaptopurine,Leukopenia
+DB01033,NUDT15,C0027947,Mercaptopurine,Neutropenia
+DB01033,NUDT15,C0010828,Mercaptopurine,Cytopenia
+DB01033,FTO,C0023530,Mercaptopurine,Leukopenia
+DB01033,FTO,C0027947,Mercaptopurine,Neutropenia
+DB01033,HLA-DQA1,C0030305,Mercaptopurine,Pancreatitis
+DB01033,HLA-DRB1,C0030305,Mercaptopurine,Pancreatitis
+DB01033,ITPA,C0854467,Mercaptopurine,Myelosuppression
+DB01033,GNMT,C0018939,Mercaptopurine,Hematologic and Lymphocytic Disorder
+DB01033,PACSIN2,C1142499,Mercaptopurine,Gastrointestinal toxicity
+DB01033,FOLH1,C0018939,Mercaptopurine,Hematologic and Lymphocytic Disorder
+DB01033,ABCC4,C0023530,Mercaptopurine,Leukopenia
+DB01033,NUDT15,C0854467,Mercaptopurine,Myelosuppression
+DB00331,SLC22A1,C1142499,Metformin,Gastrointestinal toxicity
+DB00333,COMT,C0027609,Methadone,Neonatal Abstinence Syndrome
+DB00333,PNOC,C0027609,Methadone,Neonatal Abstinence Syndrome
+DB00333,NECTIN4,C0152030,Methadone,Skin irritation
+DB00333,CYP2B6,C1969409,Methadone,Prolonged QTc
+DB00333,OPRM1,C0851578,Methadone,Sleep Disorders
+DB00333,GNB3,C0007222,Methadone,Cardiovascular Disorder
+DB00333,CYP3A4,C0549263,Methadone,Opiate withdrawal symptoms
+DB00333,CCL11,C1969971,Methadone,Insomnia
+DB00333,OPRM1,C0027609,Methadone,Neonatal Abstinence Syndrome
+DB00333,CYP2B6,C0027609,Methadone,Neonatal Abstinence Syndrome
+DB01577,BDNF,C1533217,Metamfetamine,Methamphetamine dependence
+DB01577,PICK1,C0221075,Metamfetamine,Reactive psychoses
+DB01577,DTNBP1,C0033975,Metamfetamine,Psychotic Disorders
+DB01577,GRIN1,C0033975,Metamfetamine,Psychotic Disorders
+DB01577,ESR1,C0033975,Metamfetamine,Psychotic Disorders
+DB01577,HTR1A,C1533217,Metamfetamine,Methamphetamine dependence
+DB01577,ARRB2,C1533217,Metamfetamine,Methamphetamine dependence
+DB01577,DAOA,C1533217,Metamfetamine,Methamphetamine dependence
+DB01577,DRD3,C0338656,Metamfetamine,Cognitive Impairment
+DB01577,OPRM1,C1533217,Metamfetamine,Methamphetamine dependence
+DB01577,ANKS1B,C1533217,Metamfetamine,Methamphetamine dependence
+DB00703,HLA-C,C0014518,Methazolamide,Toxic Epidermal Necrolysis
+DB00703,HLA-C,C0038325,Methazolamide,Stevens-Johnson Syndrome
+DB00703,HLA-B,C1869024,Methazolamide,Severe cutaneous adverse reactions (SMQ)
+DB00763,HLA-B,C0001824,Methimazole,Agranulocytosis
+DB00563,SLCO1B1,C1142499,Methotrexate,Gastrointestinal toxicity
+DB00563,GGH,C1142499,Methotrexate,Gastrointestinal toxicity
+DB00563,ADORA2A,C0017178,Methotrexate,Digestive System Disorder
+DB00563,SPECC1L,C0017178,Methotrexate,Digestive System Disorder
+DB00563,SHMT1,C0348754,Methotrexate,Toxic liver disease
+DB00563,ARID5B,C0023530,Methotrexate,Leukopenia
+DB00563,MTHFD1,C0002871,Methotrexate,Anemia
+DB00563,ABCC2,C0023530,Methotrexate,Leukopenia
+DB00563,GSTP1,C0876994,Methotrexate,Cardiotoxicity
+DB00563,ERCC2,C0599918,Methotrexate,Renal Toxicity
+DB00563,CLCN6,C0599918,Methotrexate,Renal Toxicity
+DB00563,MTHFR,C0599918,Methotrexate,Renal Toxicity
+DB00563,ABCC4,C0333355,Methotrexate,Mucositis
+DB00563,ABCC4,C0025517,Methotrexate,Metabolic Disorder
+DB00563,MTR,C0001824,Methotrexate,Agranulocytosis
+DB00563,ABCG2,C0333355,Methotrexate,Mucositis
+DB00563,DHFR,C0333355,Methotrexate,Mucositis
+DB00563,GGH,C0948168,Methotrexate,Bone marrow toxicity
+DB00563,ADORA2A,C0235032,Methotrexate,Neurotoxicity Syndromes
+DB00563,PACSIN2,C1142499,Methotrexate,Gastrointestinal toxicity
+DB00563,FOLH1,C0018939,Methotrexate,Hematologic and Lymphocytic Disorder
+DB00563,DOK5,C0029445,Methotrexate,Bone necrosis
+DB00563,DHFR,C0023530,Methotrexate,Leukopenia
+DB00563,BMP7,C0029445,Methotrexate,Bone necrosis
+DB01028,RYR1,C0024591,Methoxyflurane,Malignant Hyperthermia Syndrome
+DB01028,CACNA1S,C0024591,Methoxyflurane,Malignant Hyperthermia Syndrome
+DB00422,DRD1,C0027497,Methylphenidate,Nausea
+DB00422,DRD1,C0424095,Methylphenidate,Social withdrawal
+DB00959,ABCB1,C0029445,Methylprednisolone,Bone necrosis
+DB00264,ADRB2,C0020557,Metoprolol,Hypertriglyceridemia
+DB04896,MDGA2,C0549622,Milnacipran,Sexual Dysfunction
+DB01017,HLA-B,C0860207,Minocycline,Drug-Induced Liver Disease
+DB00370,SH2B1,C0023824,Mirtazapine,LDL Cholesterol Lipoproteins
+DB00295,OPRM1,C0037315,Morphine,Sleep Apnea Syndromes
+DB00295,ABCB1,C0235063,Morphine,Respiratory Depression
+DB00295,FAAH,C0027497,Morphine,Nausea
+DB00295,FAAH,C0042963,Morphine,Vomiting
+DB00295,OPRM1,C0027609,Morphine,Neonatal Abstinence Syndrome
+DB06510,ADRB1,C0013604,Muraglitazar,Edema
+DB06510,EDN1,C0013604,Muraglitazar,Edema
+DB06510,REN,C0013604,Muraglitazar,Edema
+DB00688,IMPDH1,C0023530,Mycophenolate mofetil,Leukopenia
+DB00688,UGT1A9,C0815080,Mycophenolate mofetil,organ rejection
+DB00688,UGT1A8,C0011991,Mycophenolate mofetil,Diarrhea
+DB00688,IL12A,C0002871,Mycophenolate mofetil,Anemia
+DB00688,IMPDH1,C0027497,Mycophenolate mofetil,Nausea
+DB00688,IMPDH1,C0042963,Mycophenolate mofetil,Vomiting
+DB00688,CYP2C8,C0023530,Mycophenolate mofetil,Leukopenia
+DB00688,UGT2B7,C0002871,Mycophenolate mofetil,Anemia
+DB00688,IMPDH1,C0017178,Mycophenolate mofetil,Digestive System Disorder
+DB01183,OPRM1,C0332575,Naloxone,Erythema
+DB01183,COMT,C0042963,Naloxone,Vomiting
+DB01183,COMT,C0332575,Naloxone,Erythema
+DB01149,FKBP5,C0424000,Nefazodone,Suicidal Ideation
+DB01149,ABCB1,C3277399,Nefazodone,Depression
+DB01149,HTR1B,C0424000,Nefazodone,Suicidal Ideation
+DB00238,HLA-B,C4087541,Nevirapine,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00238,HLA-B,C0014518,Nevirapine,Toxic Epidermal Necrolysis
+DB00238,HLA-B,C0038325,Nevirapine,Stevens-Johnson Syndrome
+DB00238,HLA-C,C4087541,Nevirapine,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00238,HLA-C,C0038325,Nevirapine,Stevens-Johnson Syndrome
+DB00238,HLA-C,C0014518,Nevirapine,Toxic Epidermal Necrolysis
+DB00238,HLA-DRB1,C4087541,Nevirapine,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00238,HLA-DRB1,C0038325,Nevirapine,Stevens-Johnson Syndrome
+DB00238,HLA-DRB1,C0014518,Nevirapine,Toxic Epidermal Necrolysis
+DB00238,ABCB1,C0235378,Nevirapine,Hepatotoxicity
+DB00238,HLA-C,C4227880,Nevirapine,Skin Rash
+DB00238,CYP2B6,C0014518,Nevirapine,Toxic Epidermal Necrolysis
+DB00238,CYP2B6,C0038325,Nevirapine,Stevens-Johnson Syndrome
+DB00238,TRAF3IP2,C0038325,Nevirapine,Stevens-Johnson Syndrome
+DB00238,TRAF3IP2,C0014518,Nevirapine,Toxic Epidermal Necrolysis
+DB00238,HLA-B,C4227880,Nevirapine,Skin Rash
+DB00238,HLA-DRB1,C0015967,Nevirapine,Fever
+DB00238,HLA-DRB1,C4227880,Nevirapine,Skin Rash
+DB00238,HLA-DRB1,C0235378,Nevirapine,Hepatotoxicity
+DB00238,HLA-DQB1,C3541994,Nevirapine,Drug Hypersensitivity Syndrome
+DB00238,CYP2B6,C1869024,Nevirapine,Severe cutaneous adverse reactions (SMQ)
+DB00238,GSTM1,C0038325,Nevirapine,Stevens-Johnson Syndrome
+DB00238,GSTM1,C0014518,Nevirapine,Toxic Epidermal Necrolysis
+DB00238,CYP2B6,C4087541,Nevirapine,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00238,CCHCR1,C4227880,Nevirapine,Skin Rash
+DB00238,TCF19,C4227880,Nevirapine,Skin Rash
+DB00238,POLR3G,C4227880,Nevirapine,Skin Rash
+DB00238,HLA-C,C3541994,Nevirapine,Drug Hypersensitivity Syndrome
+DB00184,CHRNB4,C0028043,Nicotine,Nicotine Dependence
+DB00184,COMT,C0028043,Nicotine,Nicotine Dependence
+DB00184,HTR3B,C0028043,Nicotine,Nicotine Dependence
+DB00184,CHRNA4,C0028047,Nicotine,Nicotine withdrawal
+DB00184,CHRNA5,C0028043,Nicotine,Nicotine Dependence
+DB00184,ANKK1,C0028043,Nicotine,Nicotine Dependence
+DB00184,DRD2,C0028043,Nicotine,Nicotine Dependence
+DB00184,CHRNA4,C0028043,Nicotine,Nicotine Dependence
+DB00184,OPRM1,C0236969,Nicotine,Substance-Related Disorders
+DB00184,CYP2A6,C0028043,Nicotine,Nicotine Dependence
+DB00184,OPRM1,C0872355,Nicotine,Nicotine craving
+DB00184,OPRM1,C0028043,Nicotine,Nicotine Dependence
+DB00184,ADGRL3,C0028043,Nicotine,Nicotine Dependence
+DB00184,CYP2A13,C0028043,Nicotine,Nicotine Dependence
+DB00184,CYP2B6,C0028043,Nicotine,Nicotine Dependence
+DB00184,CHRNA3,C0028043,Nicotine,Nicotine Dependence
+DB00184,CHRNB4,C0043094,Nicotine,Weight Gain
+DB00184,DDC,C0028043,Nicotine,Nicotine Dependence
+DB00184,CHRNB2,C0028043,Nicotine,Nicotine Dependence
+DB00184,ANKK1,C0872355,Nicotine,Nicotine craving
+DB00184,DRD2,C0872355,Nicotine,Nicotine craving
+DB04868,UGT1A1,C0020433,Nilotinib,Hyperbilirubinemia
+DB00698,G6PD,C0019054,Nitrofurantoin,Hemolysis (disorder)
+DB00540,BDNF,C0424000,Nortriptyline,Suicidal Ideation
+DB00540,ABCB1,C0020649,Nortriptyline,Hypotension
+DB00334,ABCB1,C2830004,Olanzapine,Somnolence
+DB00334,CYP3A5,C2830004,Olanzapine,Somnolence
+DB00334,ABCB1,C0004093,Olanzapine,Asthenia
+DB00334,ABCB1,C0003811,Olanzapine,Cardiac Arrhythmia
+DB00334,HTR2C,C0043094,Olanzapine,Weight Gain
+DB00334,GIPR,C0025517,Olanzapine,Metabolic Disorder
+DB00334,GIPR,C0043094,Olanzapine,Weight Gain
+DB00334,CYP2D6,C0043094,Olanzapine,Weight Gain
+DB00334,DRD2,C0043094,Olanzapine,Weight Gain
+DB00334,FAAH,C0043094,Olanzapine,Weight Gain
+DB00334,SH2B1,C0023824,Olanzapine,LDL Cholesterol Lipoproteins
+DB00334,GNB3,C0043094,Olanzapine,Weight Gain
+DB00334,HTR2A,C0043094,Olanzapine,Weight Gain
+DB00334,ADRB3,C0043094,Olanzapine,Weight Gain
+DB00334,LEP,C0043094,Olanzapine,Weight Gain
+DB00334,MC4R,C0043094,Olanzapine,Weight Gain
+DB00334,GLP1R,C0043094,Olanzapine,Weight Gain
+DB00334,CNR1,C0043094,Olanzapine,Weight Gain
+DB00334,CYP2C9,C0020649,Olanzapine,Hypotension
+DB00334,TBC1D1,C0043094,Olanzapine,Weight Gain
+DB00334,DRD2,C0025517,Olanzapine,Metabolic Disorder
+DB00334,MTHFR,C0043094,Olanzapine,Weight Gain
+DB00334,TPMT,C0015672,Olanzapine,Fatigue
+DB00334,UGT1A1,C0015672,Olanzapine,Fatigue
+DB00334,PMCH,C0028754,Olanzapine,Obesity
+DB00334,PPARG,C0043094,Olanzapine,Weight Gain
+DB00526,ERCC1,C0027947,Oxaliplatin,Neutropenia
+DB00526,ABCC2,C0040034,Oxaliplatin,Thrombocytopenia
+DB00526,ABCC2,C0235032,Oxaliplatin,Neurotoxicity Syndromes
+DB00526,UGT1A7,C0042963,Oxaliplatin,Vomiting
+DB00526,UGT1A6,C0042963,Oxaliplatin,Vomiting
+DB00776,ABCC2,C0237834,Oxcarbazepine,Resistance (Psychotherapeutic)
+DB00776,HLA-B,C0423791,Oxcarbazepine,Maculopapular Lesion
+DB00776,HLA-B,C0038325,Oxcarbazepine,Stevens-Johnson Syndrome
+DB00776,HLA-DRB1,C0423791,Oxcarbazepine,Maculopapular Lesion
+DB00776,HLA-A,C4087541,Oxcarbazepine,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00497,OPRM1,C0332575,Oxycodone,Erythema
+DB00497,COMT,C0042963,Oxycodone,Vomiting
+DB00497,COMT,C0332575,Oxycodone,Erythema
+DB00497,CYP2D6,C0027412,Oxycodone,Opioid-Related Disorders
+DB01229,OPRM1,C0235032,Paclitaxel,Neurotoxicity Syndromes
+DB01229,BCL2,C0235032,Paclitaxel,Neurotoxicity Syndromes
+DB01229,SOX10,C0235032,Paclitaxel,Neurotoxicity Syndromes
+DB01229,CYP3A5,C0235032,Paclitaxel,Neurotoxicity Syndromes
+DB01229,CYP2C8,C0235032,Paclitaxel,Neurotoxicity Syndromes
+DB01229,CDA,C0027497,Paclitaxel,Nausea
+DB01229,CYP1B1,C0151313,Paclitaxel,Sensory neuropathy
+DB01229,ABCB1,C0151313,Paclitaxel,Sensory neuropathy
+DB01229,FGD4,C0151313,Paclitaxel,Sensory neuropathy
+DB01229,CYP2C8,C0002871,Paclitaxel,Anemia
+DB01229,SOD2,C0442874,Paclitaxel,Neuropathy
+DB01229,ERCC1,C0442874,Paclitaxel,Neuropathy
+DB01229,SLCO1B3,C0002871,Paclitaxel,Anemia
+DB01229,SLCO1B3,C0040034,Paclitaxel,Thrombocytopenia
+DB01229,EPHA5,C0151313,Paclitaxel,Sensory neuropathy
+DB01229,CYP3A5,C0023530,Paclitaxel,Leukopenia
+DB01229,CYP3A5,C0027947,Paclitaxel,Neutropenia
+DB01267,MC4R,C0043094,Paliperidone,Weight Gain
+DB01267,SH2B1,C0023824,Paliperidone,LDL Cholesterol Lipoproteins
+DB00282,CYP2C8,C0029445,Pamidronic acid,Bone necrosis
+DB00715,FKBP5,C0424000,Paroxetine,Suicidal Ideation
+DB00715,ABCB1,C3277399,Paroxetine,Depression
+DB00715,HTR2A,C0027497,Paroxetine,Nausea
+DB00715,HTR2A,C0549622,Paroxetine,Sexual Dysfunction
+DB00715,MDGA2,C0549622,Paroxetine,Sexual Dysfunction
+DB00715,HTR3B,C0027497,Paroxetine,Nausea
+DB06589,UGT1A1,C0020433,Pazopanib,Hyperbilirubinemia
+DB00642,DHFR,C0015672,Pemetrexed,Fatigue
+DB01053,HLA-B,C3541994,Benzylpenicillin,Drug Hypersensitivity Syndrome
+DB00417,HLA-B,C3541994,Phenoxymethylpenicillin,Drug Hypersensitivity Syndrome
+DB01438,G6PD,C0019054,Phenazopyridine,Hemolysis (disorder)
+DB01174,HLA-B,C0038325,Phenobarbital,Stevens-Johnson Syndrome
+DB01174,MTHFR,C0033975,Phenobarbital,Psychotic Disorders
+DB00946,VKORC1,C0019080,Phenprocoumon,Hemorrhage
+DB00252,HLA-B,C4087541,Phenytoin,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00252,HLA-B,C0038325,Phenytoin,Stevens-Johnson Syndrome
+DB00252,HLA-B,C0014518,Phenytoin,Toxic Epidermal Necrolysis
+DB00252,NAT2,C0149969,Phenytoin,PHENYTOIN TOXICITY
+DB00252,EPHX1,C0376634,Phenytoin,Craniofacial Abnormalities
+DB00252,HLA-B,C1869024,Phenytoin,Severe cutaneous adverse reactions (SMQ)
+DB00252,HLA-C,C0038325,Phenytoin,Stevens-Johnson Syndrome
+DB00252,HLA-C,C0014518,Phenytoin,Toxic Epidermal Necrolysis
+DB00252,CYP2C19,C4087541,Phenytoin,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00252,CYP2C9,C0038325,Phenytoin,Stevens-Johnson Syndrome
+DB00252,HLA-A,C0014518,Phenytoin,Toxic Epidermal Necrolysis
+DB00252,HLA-A,C0038325,Phenytoin,Stevens-Johnson Syndrome
+DB00252,CFHR4,C0423791,Phenytoin,Maculopapular Lesion
+DB00252,MTHFR,C0033975,Phenytoin,Psychotic Disorders
+DB06209,CYP2C19,C0019080,Prasugrel,Hemorrhage
+DB00175,SLCO1B1,C3552487,Pravastatin,Myopathy
+DB00175,HTR3B,C0231528,Pravastatin,Myalgia
+DB00175,HTR7,C0231528,Pravastatin,Myalgia
+DB00175,HLA-DRB1,C3552487,Pravastatin,Myopathy
+DB00860,ABCB1,C0029445,Prednisolone,Bone necrosis
+DB00860,PNPLA3,C0235378,Prednisolone,Hepatotoxicity
+DB00635,CTLA4,C0151313,Prednisone,Sensory neuropathy
+DB00635,ABCB1,C0011991,Prednisone,Diarrhea
+DB00635,ABCB1,C0042963,Prednisone,Vomiting
+DB00635,DOK5,C0029445,Prednisone,Bone necrosis
+DB00635,BMP7,C0029445,Prednisone,Bone necrosis
+DB01087,G6PD,C0002871,Primaquine,Anemia
+DB01087,IKBKG,C0002871,Primaquine,Anemia
+DB00818,ADRB2,C0020649,Propofol,Hypotension
+DB00550,HLA-B,C0001824,Propylthiouracil,Agranulocytosis
+DB00339,NAT2,C0348754,Pyrazinamide,Toxic liver disease
+DB00339,GSTT1,C0235378,Pyrazinamide,Hepatotoxicity
+DB00339,GSTM1,C0235378,Pyrazinamide,Hepatotoxicity
+DB00339,TNF,C0348754,Pyrazinamide,Toxic liver disease
+DB00339,CYP2B6,C0860207,Pyrazinamide,Drug-Induced Liver Disease
+DB00339,NAT2,C0235378,Pyrazinamide,Hepatotoxicity
+DB00339,CYP2C19,C0423791,Pyrazinamide,Maculopapular Lesion
+DB00339,CYP2C9,C0423791,Pyrazinamide,Maculopapular Lesion
+DB00205,G6PD,C0019054,Pyrimethamine,Hemolysis (disorder)
+DB00205,G6PD,C0002871,Pyrimethamine,Anemia
+DB00205,IKBKG,C0002871,Pyrimethamine,Anemia
+DB01224,MC4R,C0043094,Quetiapine,Weight Gain
+DB01224,MC4R,C0020557,Quetiapine,Hypertriglyceridemia
+DB01224,GRIN2B,C0027765,Quetiapine,Nervous System Disorder
+DB01224,GRIN2B,C0013144,Quetiapine,Sleepiness
+DB01224,FAAH,C0043094,Quetiapine,Weight Gain
+DB01224,SH2B1,C0023824,Quetiapine,LDL Cholesterol Lipoproteins
+DB01224,CNR1,C0043094,Quetiapine,Weight Gain
+DB00908,KCNE1,C0040479,Quinidine,Torsades de Pointes
+DB00293,TYMS,C0004093,Raltitrexed,Asthenia
+DB00899,ADRB2,C0020649,Remifentanil,Hypotension
+DB00811,ITPA,C0002871,Ribavirin,Anemia
+DB00811,VDR,C0002871,Ribavirin,Anemia
+DB00811,SLC28A2,C0002871,Ribavirin,Anemia
+DB00811,IL6,C3277399,Ribavirin,Depression
+DB00811,SLC6A4,C3277399,Ribavirin,Depression
+DB01045,NAT2,C0348754,Rifampicin,Toxic liver disease
+DB01045,GSTT1,C0235378,Rifampicin,Hepatotoxicity
+DB01045,GSTM1,C0235378,Rifampicin,Hepatotoxicity
+DB01045,TNF,C0348754,Rifampicin,Toxic liver disease
+DB01045,CYP2B6,C0860207,Rifampicin,Drug-Induced Liver Disease
+DB01045,NAT2,C0235378,Rifampicin,Hepatotoxicity
+DB01045,GSTP1,C0860207,Rifampicin,Drug-Induced Liver Disease
+DB01045,CUX2,C0860207,Rifampicin,Drug-Induced Liver Disease
+DB01045,RIPOR2,C0860207,Rifampicin,Drug-Induced Liver Disease
+DB01045,AGBL4,C0860207,Rifampicin,Drug-Induced Liver Disease
+DB01045,CYP2C19,C0423791,Rifampicin,Maculopapular Lesion
+DB01045,NOS2,C0348754,Rifampicin,Toxic liver disease
+DB01045,SLCO1B1,C0860207,Rifampicin,Drug-Induced Liver Disease
+DB01045,CYP2C9,C0423791,Rifampicin,Maculopapular Lesion
+DB00734,HTR2C,C0524620,Risperidone,Metabolic Syndrome
+DB00734,UGT1A1,C0020514,Risperidone,Hyperprolactinemia
+DB00734,MC4R,C0043094,Risperidone,Weight Gain
+DB00734,MC4R,C0020557,Risperidone,Hypertriglyceridemia
+DB00734,FAAH,C0043094,Risperidone,Weight Gain
+DB00734,HTR2A,C0007222,Risperidone,Cardiovascular Disorder
+DB00734,SH2B1,C0023824,Risperidone,LDL Cholesterol Lipoproteins
+DB00734,ANKK1,C0020514,Risperidone,Hyperprolactinemia
+DB00734,DRD2,C0020514,Risperidone,Hyperprolactinemia
+DB00734,LEP,C0043094,Risperidone,Weight Gain
+DB00734,DRD3,C0015371,Risperidone,Extrapyramidal Disorders
+DB00734,HTR2C,C0043094,Risperidone,Weight Gain
+DB00734,CNR1,C0043094,Risperidone,Weight Gain
+DB00734,DRD2,C0043094,Risperidone,Weight Gain
+DB00734,ABCB1,C1969409,Risperidone,Prolonged QTc
+DB00503,APOE,C0020557,Ritonavir,Hypertriglyceridemia
+DB00503,APOC3,C0020557,Ritonavir,Hypertriglyceridemia
+DB00503,UGT1A1,C0392525,Ritonavir,Nephrolithiasis
+DB00503,UGT1A3,C0020433,Ritonavir,Hyperbilirubinemia
+DB00503,UGT1A7,C0020433,Ritonavir,Hyperbilirubinemia
+DB00503,APOE,C0025517,Ritonavir,Metabolic Disorder
+DB06228,ABCB1,C0040038,Rivaroxaban,Thromboembolism
+DB00412,PLIN1,C0043094,Rosiglitazone,Weight Gain
+DB00412,CYP2C8,C0043094,Rosiglitazone,Weight Gain
+DB00412,CYP2C8,C0013604,Rosiglitazone,Edema
+DB01098,COQ2,C3552487,Rosuvastatin,Myopathy
+DB01098,SLCO1B1,C3552487,Rosuvastatin,Myopathy
+DB01098,HLA-DRB1,C3552487,Rosuvastatin,Myopathy
+DB01104,SLC6A4,C0549622,Sertraline,Sexual Dysfunction
+DB01104,HTR2A,C0549622,Sertraline,Sexual Dysfunction
+DB01236,RYR1,C0024591,Sevoflurane,Malignant Hyperthermia Syndrome
+DB01236,ADRB2,C0020649,Sevoflurane,Hypotension
+DB01236,CACNA1S,C0024591,Sevoflurane,Malignant Hyperthermia Syndrome
+DB00641,ABCB1,C0231528,Simvastatin,Myalgia
+DB00641,GATM,C3552487,Simvastatin,Myopathy
+DB00641,HTR3B,C0231528,Simvastatin,Myalgia
+DB00641,HTR7,C0231528,Simvastatin,Myalgia
+DB00641,SLCO1B1,C3552487,Simvastatin,Myopathy
+DB00641,RYR2,C0231528,Simvastatin,Myalgia
+DB00641,HLA-DRB1,C3552487,Simvastatin,Myopathy
+DB00877,ABCB1,C0025517,Sirolimus,Metabolic Disorder
+DB00877,UGT1A8,C0011991,Sirolimus,Diarrhea
+DB00877,TCF7L2,C0011849,Sirolimus,Diabetes Mellitus
+DB00398,UGT1A9,C0549410,Sorafenib,Palmar-Plantar Erythrodysthesia
+DB00398,UGT1A9,C0011991,Sorafenib,Diarrhea
+DB00398,VEGFA,C0549410,Sorafenib,Palmar-Plantar Erythrodysthesia
+DB00398,ABCB1,C4014808,Sorafenib,Hypertension
+DB00398,SLCO1B1,C0040034,Sorafenib,Thrombocytopenia
+DB00398,SLCO1B1,C0011991,Sorafenib,Diarrhea
+DB00398,KDR,C0549410,Sorafenib,Palmar-Plantar Erythrodysthesia
+DB00398,KDR,C4014808,Sorafenib,Hypertension
+DB00398,ABCC2,C4227880,Sorafenib,Skin Rash
+DB00398,TNF,C0549410,Sorafenib,Palmar-Plantar Erythrodysthesia
+DB00398,PIK3R5,C4014808,Sorafenib,Hypertension
+DB00398,EPAS1,C1167791,Sorafenib,Skin toxicity
+DB00398,UGT1A1,C0020433,Sorafenib,Hyperbilirubinemia
+DB00398,PRKCE,C4014808,Sorafenib,Hypertension
+DB00398,MAP2K6,C0011991,Sorafenib,Diarrhea
+DB00398,CDH13,C0011991,Sorafenib,Diarrhea
+DB00398,WWOX,C0011991,Sorafenib,Diarrhea
+DB00398,ADAMTS18,C4014808,Sorafenib,Hypertension
+DB00398,EGFR,C4014808,Sorafenib,Hypertension
+DB00398,EGFR,C0011991,Sorafenib,Diarrhea
+DB00398,MAP2K6,C1167791,Sorafenib,Skin toxicity
+DB00398,VEGFB,C1167791,Sorafenib,Skin toxicity
+DB00489,KCNE1,C0040479,Sotalol,Torsades de Pointes
+DB00649,TNF,C0442874,Stavudine,Neuropathy
+DB00649,SAMHD1,C0151313,Stavudine,Sensory neuropathy
+DB01082,GSTT1,C0235378,Streptomycin,Hepatotoxicity
+DB01082,GSTM1,C0235378,Streptomycin,Hepatotoxicity
+DB00202,RYR1,C0024591,Succinylcholine,Malignant Hyperthermia Syndrome
+DB00202,BCHE,C0003578,Succinylcholine,Apnea
+DB00202,CACNA1S,C0024591,Succinylcholine,Malignant Hyperthermia Syndrome
+DB00708,CYP3A4,C0035229,Sufentanil,Respiratory Insufficiency
+DB01299,G6PD,C0019054,Sulfadoxine,Hemolysis (disorder)
+DB01299,G6PD,C0002871,Sulfadoxine,Anemia
+DB01299,IKBKG,C0002871,Sulfadoxine,Anemia
+DB01015,GCLC,C4014808,Sulfamethoxazole,Hypertension
+DB01015,G6PD,C0019054,Sulfamethoxazole,Hemolysis (disorder)
+DB00664,G6PD,C0002871,Sulfametopyrazine,Anemia
+DB00795,G6PD,C0019054,Sulfasalazine,Hemolysis (disorder)
+DB00795,HLA-B,C4087541,Sulfasalazine,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00669,HTR2A,C0018681,Sumatriptan,Headache
+DB01268,VEGFA,C4014808,Sunitinib,Hypertension
+DB01268,ABCB1,C0027947,Sunitinib,Neutropenia
+DB01268,ABCB1,C0023530,Sunitinib,Leukopenia
+DB01268,ABCB1,C0011991,Sunitinib,Diarrhea
+DB01268,ABCB1,C0549410,Sunitinib,Palmar-Plantar Erythrodysthesia
+DB01268,ABCB1,C4014808,Sunitinib,Hypertension
+DB01268,NR1I2,C4014808,Sunitinib,Hypertension
+DB01268,CXCL8,C4014808,Sunitinib,Hypertension
+DB01268,FLT3,C0854467,Sunitinib,Myelosuppression
+DB00864,PPARA,C0011849,Tacrolimus,Diabetes Mellitus
+DB00864,TCF7L2,C0011849,Tacrolimus,Diabetes Mellitus
+DB00864,UGT1A8,C0011991,Tacrolimus,Diarrhea
+DB00864,CYP2J2,C0027497,Tacrolimus,Nausea
+DB00864,CYP2J2,C0042963,Tacrolimus,Vomiting
+DB00864,CYP2C8,C0151746,Tacrolimus,Abnormal renal function
+DB00864,CYP3A5,C0020473,Tacrolimus,Hyperlipidemia
+DB00864,CYP3A5,C0599918,Tacrolimus,Renal Toxicity
+DB00864,CYP3A4,C0815080,Tacrolimus,organ rejection
+DB00864,CYP3A5,C0235032,Tacrolimus,Neurotoxicity Syndromes
+DB00864,CAPN10,C0011849,Tacrolimus,Diabetes Mellitus
+DB00864,CYP3A5,C0151746,Tacrolimus,Abnormal renal function
+DB00864,KCNQ1,C0011849,Tacrolimus,Diabetes Mellitus
+DB00864,CYP3A5,C3714514,Tacrolimus,Infection
+DB00864,ABCB1,C0020621,Tacrolimus,Hypokalemia
+DB00864,ABCB1,C0815080,Tacrolimus,organ rejection
+DB00864,CYP3A5,C0007222,Tacrolimus,Cardiovascular Disorder
+DB00864,CYP3A5,C0348754,Tacrolimus,Toxic liver disease
+DB00864,FOXP3,C0599918,Tacrolimus,Renal Toxicity
+DB00864,CRTC2,C0011849,Tacrolimus,Diabetes Mellitus
+DB00864,CYP3A5,C0815080,Tacrolimus,organ rejection
+DB00864,POR,C0011849,Tacrolimus,Diabetes Mellitus
+DB00675,ESR2,C0025517,Tamoxifen,Metabolic Disorder
+DB00675,E2F7,C4227764,Tamoxifen,Osteopenia
+DB00675,CYP3A4,C0476089,Tamoxifen,Endometrial Carcinoma
+DB00675,NCOA1,C0877225,Tamoxifen,Decreased Bone Density
+DB14126,ABCC2,C1839603,Tenofovir,Proximal Tubulopathy
+DB14126,ABCC10,C0151747,Tenofovir,Renal tubular disorder
+DB14126,ABCC2,C0022658,Tenofovir,Kidney Diseases
+DB14126,ABCC4,C0022658,Tenofovir,Kidney Diseases
+DB14126,ABCC2,C0151746,Tenofovir,Abnormal renal function
+DB14126,OCRL,C0151746,Tenofovir,Abnormal renal function
+DB14126,ABCC2,C0151747,Tenofovir,Renal tubular disorder
+DB00300,ABCC10,C0599918,Tenofovir disoproxil,Renal Toxicity
+DB00300,ABCC4,C0599918,Tenofovir disoproxil,Renal Toxicity
+DB00300,SLC28A2,C0599918,Tenofovir disoproxil,Renal Toxicity
+DB01041,GSTT1,C0235032,Thalidomide,Neurotoxicity Syndromes
+DB00352,DOK5,C0029445,Tioguanine,Bone necrosis
+DB00352,BMP7,C0029445,Tioguanine,Bone necrosis
+DB00352,NUDT15,C0854467,Tioguanine,Myelosuppression
+DB00679,CYP1A2,C0686347,Thioridazine,Tardive Dyskinesia
+DB09289,OPRM1,C0424000,Tianeptine,Suicidal Ideation
+DB00208,HLA-B,C0348754,Ticlopidine,Toxic liver disease
+DB00208,HLA-C,C0348754,Ticlopidine,Toxic liver disease
+DB00193,COMT,C0332575,Tramadol,Erythema
+DB00193,ABCB1,C0027412,Tramadol,Opioid-Related Disorders
+DB00193,CYP2D6,C0876994,Tramadol,Cardiotoxicity
+DB00193,CYP2D6,C0344106,Tramadol,Sedation
+DB07615,UGT1A1,C0020433,Tranilast,Hyperbilirubinemia
+DB13323,HLA-B,C4013837,Trichloroethylene,Dermatitis
+DB00831,CYP1A2,C0686347,Trifluoperazine,Tardive Dyskinesia
+DB01610,ABCC4,C0027947,Valganciclovir,Neutropenia
+DB01610,ABCB1,C0027947,Valganciclovir,Neutropenia
+DB00313,SH2B1,C0023824,Valproic acid,LDL Cholesterol Lipoproteins
+DB00313,POLG,C0348754,Valproic acid,Toxic liver disease
+DB00313,LEPR,C0043094,Valproic acid,Weight Gain
+DB00313,ANKK1,C0043094,Valproic acid,Weight Gain
+DB00313,COL1A1,C0877225,Valproic acid,Decreased Bone Density
+DB00313,CYP2C19,C0043094,Valproic acid,Weight Gain
+DB00512,HLA-A,C4087541,Vancomycin,Drug reaction with eosinophilia and systemic symptoms syndrome (SMQ)
+DB00285,FKBP5,C0424000,Venlafaxine,Suicidal Ideation
+DB00285,ABCB1,C3277399,Venlafaxine,Depression
+DB00285,HTR1B,C0424000,Venlafaxine,Suicidal Ideation
+DB00285,CYP2C19,C2215663,Venlafaxine,agitated affect
+DB00661,NR1H3,C1320716,Verapamil,Cardiovascular event
+DB00661,NOS1AP,C1969409,Verapamil,Prolonged QTc
+DB00661,GRK4,C1320716,Verapamil,Cardiovascular event
+DB00661,NR1H3,C0011065,Verapamil,Dead
+DB00661,NR1H3,C0027051,Verapamil,Myocardial Infarction
+DB00661,NR1H3,C3554760,Verapamil,Stroke
+DB00661,PLEKHH2,C0011849,Verapamil,Diabetes Mellitus
+DB00541,ABCB1,C0011991,Vincristine,Diarrhea
+DB00541,ABCB1,C0042963,Vincristine,Vomiting
+DB00541,ACTG1,C0235032,Vincristine,Neurotoxicity Syndromes
+DB00541,CAPG,C0235032,Vincristine,Neurotoxicity Syndromes
+DB00541,CEP72,C0151313,Vincristine,Sensory neuropathy
+DB00541,ABCB1,C0235032,Vincristine,Neurotoxicity Syndromes
+DB00541,PNPLA3,C0235378,Vincristine,Hepatotoxicity
+DB00541,DOK5,C0029445,Vincristine,Bone necrosis
+DB00541,BMP7,C0029445,Vincristine,Bone necrosis
+DB00309,ABCB1,C0011991,Vindesine,Diarrhea
+DB00309,ABCB1,C0042963,Vindesine,Vomiting
+DB00682,APOE,C0019080,Warfarin,Hemorrhage
+DB00682,VKORC1,C0019080,Warfarin,Hemorrhage
+DB00682,THBD,C0019080,Warfarin,Hemorrhage
+DB00682,CYP2C9,C0019080,Warfarin,Hemorrhage
+DB00682,APOB,C0019080,Warfarin,Hemorrhage
+DB00682,EPHA7,C0019080,Warfarin,Hemorrhage
+DB00399,FDPS,C0029445,Zoledronic acid,Bone necrosis
+DB00399,CYP2C8,C0029445,Zoledronic acid,Bone necrosis
+DB00399,PPCDC,C0002453,Zoledronic acid,Amenorrhea
+DB00909,HLA-A,C1869024,Zonisamide,Severe cutaneous adverse reactions (SMQ)
